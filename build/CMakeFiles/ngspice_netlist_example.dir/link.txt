@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/ngspice_netlist_example.dir/example_netlist.cpp.o CMakeFiles/ngspice_netlist_example.dir/Ngspice.cpp.o -o ngspice_netlist_example  -Wl,-rpath,/usr/local/lib /usr/local/lib/libngspice.so 

@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/ngspice_simple_single_c.dir/main.c.o -o ngspice_simple_single_c  -Wl,-rpath,/usr/local/lib /usr/local/lib/libngspice.so 
