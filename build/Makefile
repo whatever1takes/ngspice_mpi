@@ -142,12 +142,53 @@ ngspice_simple_single/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_simple_single.dir/build.make CMakeFiles/ngspice_simple_single.dir/build
 .PHONY : ngspice_simple_single/fast
 
+#=============================================================================
+# Target rules for targets named ngspice_serial
+
+# Build rule for target.
+ngspice_serial: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 ngspice_serial
+.PHONY : ngspice_serial
+
+# fast build rule for target.
+ngspice_serial/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_serial.dir/build.make CMakeFiles/ngspice_serial.dir/build
+.PHONY : ngspice_serial/fast
+
+#=============================================================================
+# Target rules for targets named ngspice_single_test
+
+# Build rule for target.
+ngspice_single_test: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 ngspice_single_test
+.PHONY : ngspice_single_test
+
+# fast build rule for target.
+ngspice_single_test/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_single_test.dir/build.make CMakeFiles/ngspice_single_test.dir/build
+.PHONY : ngspice_single_test/fast
+
+#=============================================================================
+# Target rules for targets named ngspice_parallel
+
+# Build rule for target.
+ngspice_parallel: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 ngspice_parallel
+.PHONY : ngspice_parallel
+
+# fast build rule for target.
+ngspice_parallel/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_parallel.dir/build.make CMakeFiles/ngspice_parallel.dir/build
+.PHONY : ngspice_parallel/fast
+
 Ngspice.o: Ngspice.cpp.o
 .PHONY : Ngspice.o
 
 # target to build an object file
 Ngspice.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_simple_single.dir/build.make CMakeFiles/ngspice_simple_single.dir/Ngspice.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_serial.dir/build.make CMakeFiles/ngspice_serial.dir/Ngspice.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_single_test.dir/build.make CMakeFiles/ngspice_single_test.dir/Ngspice.cpp.o
 .PHONY : Ngspice.cpp.o
 
 Ngspice.i: Ngspice.cpp.i
@@ -156,6 +197,8 @@ Ngspice.i: Ngspice.cpp.i
 # target to preprocess a source file
 Ngspice.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_simple_single.dir/build.make CMakeFiles/ngspice_simple_single.dir/Ngspice.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_serial.dir/build.make CMakeFiles/ngspice_serial.dir/Ngspice.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_single_test.dir/build.make CMakeFiles/ngspice_single_test.dir/Ngspice.cpp.i
 .PHONY : Ngspice.cpp.i
 
 Ngspice.s: Ngspice.cpp.s
@@ -164,6 +207,8 @@ Ngspice.s: Ngspice.cpp.s
 # target to generate assembly for a file
 Ngspice.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_simple_single.dir/build.make CMakeFiles/ngspice_simple_single.dir/Ngspice.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_serial.dir/build.make CMakeFiles/ngspice_serial.dir/Ngspice.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_single_test.dir/build.make CMakeFiles/ngspice_single_test.dir/Ngspice.cpp.s
 .PHONY : Ngspice.cpp.s
 
 main.o: main.c.o
@@ -214,6 +259,78 @@ main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_simple_single.dir/build.make CMakeFiles/ngspice_simple_single.dir/main.cpp.s
 .PHONY : main.cpp.s
 
+main_parallel.o: main_parallel.cpp.o
+.PHONY : main_parallel.o
+
+# target to build an object file
+main_parallel.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_parallel.dir/build.make CMakeFiles/ngspice_parallel.dir/main_parallel.cpp.o
+.PHONY : main_parallel.cpp.o
+
+main_parallel.i: main_parallel.cpp.i
+.PHONY : main_parallel.i
+
+# target to preprocess a source file
+main_parallel.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_parallel.dir/build.make CMakeFiles/ngspice_parallel.dir/main_parallel.cpp.i
+.PHONY : main_parallel.cpp.i
+
+main_parallel.s: main_parallel.cpp.s
+.PHONY : main_parallel.s
+
+# target to generate assembly for a file
+main_parallel.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_parallel.dir/build.make CMakeFiles/ngspice_parallel.dir/main_parallel.cpp.s
+.PHONY : main_parallel.cpp.s
+
+main_serial.o: main_serial.cpp.o
+.PHONY : main_serial.o
+
+# target to build an object file
+main_serial.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_serial.dir/build.make CMakeFiles/ngspice_serial.dir/main_serial.cpp.o
+.PHONY : main_serial.cpp.o
+
+main_serial.i: main_serial.cpp.i
+.PHONY : main_serial.i
+
+# target to preprocess a source file
+main_serial.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_serial.dir/build.make CMakeFiles/ngspice_serial.dir/main_serial.cpp.i
+.PHONY : main_serial.cpp.i
+
+main_serial.s: main_serial.cpp.s
+.PHONY : main_serial.s
+
+# target to generate assembly for a file
+main_serial.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_serial.dir/build.make CMakeFiles/ngspice_serial.dir/main_serial.cpp.s
+.PHONY : main_serial.cpp.s
+
+single_test.o: single_test.cpp.o
+.PHONY : single_test.o
+
+# target to build an object file
+single_test.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_single_test.dir/build.make CMakeFiles/ngspice_single_test.dir/single_test.cpp.o
+.PHONY : single_test.cpp.o
+
+single_test.i: single_test.cpp.i
+.PHONY : single_test.i
+
+# target to preprocess a source file
+single_test.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_single_test.dir/build.make CMakeFiles/ngspice_single_test.dir/single_test.cpp.i
+.PHONY : single_test.cpp.i
+
+single_test.s: single_test.cpp.s
+.PHONY : single_test.s
+
+# target to generate assembly for a file
+single_test.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_single_test.dir/build.make CMakeFiles/ngspice_single_test.dir/single_test.cpp.s
+.PHONY : single_test.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -222,8 +339,11 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
+	@echo "... ngspice_parallel"
+	@echo "... ngspice_serial"
 	@echo "... ngspice_simple_single"
 	@echo "... ngspice_simple_single_c"
+	@echo "... ngspice_single_test"
 	@echo "... Ngspice.o"
 	@echo "... Ngspice.i"
 	@echo "... Ngspice.s"
@@ -233,6 +353,15 @@ help:
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"
+	@echo "... main_parallel.o"
+	@echo "... main_parallel.i"
+	@echo "... main_parallel.s"
+	@echo "... main_serial.o"
+	@echo "... main_serial.i"
+	@echo "... main_serial.s"
+	@echo "... single_test.o"
+	@echo "... single_test.i"
+	@echo "... single_test.s"
 .PHONY : help
 
 

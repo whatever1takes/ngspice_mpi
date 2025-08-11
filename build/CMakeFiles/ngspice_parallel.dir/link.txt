@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/ngspice_parallel.dir/main_parallel.cpp.o -o ngspice_parallel  -lpthread 

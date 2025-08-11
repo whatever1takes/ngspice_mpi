@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/ngspice_single_test.dir/single_test.cpp.o CMakeFiles/ngspice_single_test.dir/Ngspice.cpp.o -o ngspice_single_test  -Wl,-rpath,/usr/local/lib /usr/local/lib/libngspice.so 

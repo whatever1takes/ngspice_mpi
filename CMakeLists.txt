@@ -51,6 +51,18 @@ target_link_libraries(ngspice_simple_single_c ${NGSPICE_LIBRARY})
 add_executable(ngspice_simple_single main.cpp Ngspice.cpp)
 target_link_libraries(ngspice_simple_single ${NGSPICE_LIBRARY})
 
+# Serial version (backup)
+add_executable(ngspice_serial main_serial.cpp Ngspice.cpp)
+target_link_libraries(ngspice_serial ${NGSPICE_LIBRARY})
+
+# Single test executable for parallel runner
+add_executable(ngspice_single_test single_test.cpp Ngspice.cpp)
+target_link_libraries(ngspice_single_test ${NGSPICE_LIBRARY})
+
+# Parallel version
+add_executable(ngspice_parallel main_parallel.cpp)
+target_link_libraries(ngspice_parallel pthread)
+
 
 
 # Show configuration
@@ -61,7 +73,9 @@ message(STATUS "NGSpice found: ${NGSPICE_LIBRARY}")
 message(STATUS "C++ Standard: ${CMAKE_CXX_STANDARD}")
 message(STATUS "Executables:")
 message(STATUS "  - ngspice_simple_single_c (C version)")
-message(STATUS "  - ngspice_simple_single (C++ version with file)")
-message(STATUS "  - ngspice_netlist_example (C++ version with netlist)")
+message(STATUS "  - ngspice_simple_single (C++ version)")
+message(STATUS "  - ngspice_serial (Serial backup)")
+message(STATUS "  - ngspice_single_test (Single test)")
+message(STATUS "  - ngspice_parallel (Parallel version)")
 message(STATUS "====================================")
 message(STATUS "")

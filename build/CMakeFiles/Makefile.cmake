@@ -120,4 +120,7 @@ set(CMAKE_MAKEFILE_PRODUCTS
 set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/ngspice_simple_single_c.dir/DependInfo.cmake"
   "CMakeFiles/ngspice_simple_single.dir/DependInfo.cmake"
+  "CMakeFiles/ngspice_serial.dir/DependInfo.cmake"
+  "CMakeFiles/ngspice_single_test.dir/DependInfo.cmake"
+  "CMakeFiles/ngspice_parallel.dir/DependInfo.cmake"
   )

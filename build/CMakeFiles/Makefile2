@@ -65,6 +65,9 @@ CMAKE_BINARY_DIR = /home/zhouwen/simple_single/build
 # The main recursive "all" target.
 all: CMakeFiles/ngspice_simple_single_c.dir/all
 all: CMakeFiles/ngspice_simple_single.dir/all
+all: CMakeFiles/ngspice_serial.dir/all
+all: CMakeFiles/ngspice_single_test.dir/all
+all: CMakeFiles/ngspice_parallel.dir/all
 .PHONY : all
 
 # The main recursive "preinstall" target.
@@ -74,6 +77,9 @@ preinstall:
 # The main recursive "clean" target.
 clean: CMakeFiles/ngspice_simple_single_c.dir/clean
 clean: CMakeFiles/ngspice_simple_single.dir/clean
+clean: CMakeFiles/ngspice_serial.dir/clean
+clean: CMakeFiles/ngspice_single_test.dir/clean
+clean: CMakeFiles/ngspice_parallel.dir/clean
 .PHONY : clean
 
 #=============================================================================
@@ -83,7 +89,7 @@ clean: CMakeFiles/ngspice_simple_single.dir/clean
 CMakeFiles/ngspice_simple_single_c.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_simple_single_c.dir/build.make CMakeFiles/ngspice_simple_single_c.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_simple_single_c.dir/build.make CMakeFiles/ngspice_simple_single_c.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/zhouwen/simple_single/build/CMakeFiles --progress-num=4,5 "Built target ngspice_simple_single_c"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/zhouwen/simple_single/build/CMakeFiles --progress-num=9,10 "Built target ngspice_simple_single_c"
 .PHONY : CMakeFiles/ngspice_simple_single_c.dir/all
 
 # Build rule for subdir invocation for target.
@@ -109,7 +115,7 @@ CMakeFiles/ngspice_simple_single_c.dir/clean:
 CMakeFiles/ngspice_simple_single.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_simple_single.dir/build.make CMakeFiles/ngspice_simple_single.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_simple_single.dir/build.make CMakeFiles/ngspice_simple_single.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/zhouwen/simple_single/build/CMakeFiles --progress-num=1,2,3 "Built target ngspice_simple_single"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/zhouwen/simple_single/build/CMakeFiles --progress-num=6,7,8 "Built target ngspice_simple_single"
 .PHONY : CMakeFiles/ngspice_simple_single.dir/all
 
 # Build rule for subdir invocation for target.
@@ -127,6 +133,84 @@ ngspice_simple_single: CMakeFiles/ngspice_simple_single.dir/rule
 CMakeFiles/ngspice_simple_single.dir/clean:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_simple_single.dir/build.make CMakeFiles/ngspice_simple_single.dir/clean
 .PHONY : CMakeFiles/ngspice_simple_single.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/ngspice_serial.dir
+
+# All Build rule for target.
+CMakeFiles/ngspice_serial.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_serial.dir/build.make CMakeFiles/ngspice_serial.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_serial.dir/build.make CMakeFiles/ngspice_serial.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/zhouwen/simple_single/build/CMakeFiles --progress-num=3,4,5 "Built target ngspice_serial"
+.PHONY : CMakeFiles/ngspice_serial.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/ngspice_serial.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/zhouwen/simple_single/build/CMakeFiles 3
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/ngspice_serial.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/zhouwen/simple_single/build/CMakeFiles 0
+.PHONY : CMakeFiles/ngspice_serial.dir/rule
+
+# Convenience name for target.
+ngspice_serial: CMakeFiles/ngspice_serial.dir/rule
+.PHONY : ngspice_serial
+
+# clean rule for target.
+CMakeFiles/ngspice_serial.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_serial.dir/build.make CMakeFiles/ngspice_serial.dir/clean
+.PHONY : CMakeFiles/ngspice_serial.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/ngspice_single_test.dir
+
+# All Build rule for target.
+CMakeFiles/ngspice_single_test.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_single_test.dir/build.make CMakeFiles/ngspice_single_test.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_single_test.dir/build.make CMakeFiles/ngspice_single_test.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/zhouwen/simple_single/build/CMakeFiles --progress-num=11,12,13 "Built target ngspice_single_test"
+.PHONY : CMakeFiles/ngspice_single_test.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/ngspice_single_test.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/zhouwen/simple_single/build/CMakeFiles 3
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/ngspice_single_test.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/zhouwen/simple_single/build/CMakeFiles 0
+.PHONY : CMakeFiles/ngspice_single_test.dir/rule
+
+# Convenience name for target.
+ngspice_single_test: CMakeFiles/ngspice_single_test.dir/rule
+.PHONY : ngspice_single_test
+
+# clean rule for target.
+CMakeFiles/ngspice_single_test.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_single_test.dir/build.make CMakeFiles/ngspice_single_test.dir/clean
+.PHONY : CMakeFiles/ngspice_single_test.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/ngspice_parallel.dir
+
+# All Build rule for target.
+CMakeFiles/ngspice_parallel.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_parallel.dir/build.make CMakeFiles/ngspice_parallel.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_parallel.dir/build.make CMakeFiles/ngspice_parallel.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/zhouwen/simple_single/build/CMakeFiles --progress-num=1,2 "Built target ngspice_parallel"
+.PHONY : CMakeFiles/ngspice_parallel.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/ngspice_parallel.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/zhouwen/simple_single/build/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/ngspice_parallel.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/zhouwen/simple_single/build/CMakeFiles 0
+.PHONY : CMakeFiles/ngspice_parallel.dir/rule
+
+# Convenience name for target.
+ngspice_parallel: CMakeFiles/ngspice_parallel.dir/rule
+.PHONY : ngspice_parallel
+
+# clean rule for target.
+CMakeFiles/ngspice_parallel.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ngspice_parallel.dir/build.make CMakeFiles/ngspice_parallel.dir/clean
+.PHONY : CMakeFiles/ngspice_parallel.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

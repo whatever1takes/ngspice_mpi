@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/ngspice_serial.dir/main_serial.cpp.o CMakeFiles/ngspice_serial.dir/Ngspice.cpp.o -o ngspice_serial  -Wl,-rpath,/usr/local/lib /usr/local/lib/libngspice.so 
