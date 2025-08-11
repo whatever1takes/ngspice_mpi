@@ -1,4 +1,4 @@
-/home/zhouwen/ngspice_parallel/simple_single/build/CMakeFiles/ngspice_simple_single_c.dir
-/home/zhouwen/ngspice_parallel/simple_single/build/CMakeFiles/ngspice_simple_single.dir
-/home/zhouwen/ngspice_parallel/simple_single/build/CMakeFiles/edit_cache.dir
-/home/zhouwen/ngspice_parallel/simple_single/build/CMakeFiles/rebuild_cache.dir
+/home/zhouwen/simple_single/build/CMakeFiles/ngspice_simple_single_c.dir
+/home/zhouwen/simple_single/build/CMakeFiles/ngspice_simple_single.dir
+/home/zhouwen/simple_single/build/CMakeFiles/edit_cache.dir
+/home/zhouwen/simple_single/build/CMakeFiles/rebuild_cache.dir

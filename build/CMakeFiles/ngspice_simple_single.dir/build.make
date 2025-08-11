@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/zhouwen/ngspice_parallel/simple_single
+CMAKE_SOURCE_DIR = /home/zhouwen/simple_single
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/zhouwen/ngspice_parallel/simple_single/build
+CMAKE_BINARY_DIR = /home/zhouwen/simple_single/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/ngspice_simple_single.dir/depend.make
@@ -72,30 +72,30 @@ include CMakeFiles/ngspice_simple_single.dir/flags.make
 CMakeFiles/ngspice_simple_single.dir/main.cpp.o: CMakeFiles/ngspice_simple_single.dir/flags.make
 CMakeFiles/ngspice_simple_single.dir/main.cpp.o: ../main.cpp
 CMakeFiles/ngspice_simple_single.dir/main.cpp.o: CMakeFiles/ngspice_simple_single.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhouwen/ngspice_parallel/simple_single/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/ngspice_simple_single.dir/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ngspice_simple_single.dir/main.cpp.o -MF CMakeFiles/ngspice_simple_single.dir/main.cpp.o.d -o CMakeFiles/ngspice_simple_single.dir/main.cpp.o -c /home/zhouwen/ngspice_parallel/simple_single/main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhouwen/simple_single/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/ngspice_simple_single.dir/main.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ngspice_simple_single.dir/main.cpp.o -MF CMakeFiles/ngspice_simple_single.dir/main.cpp.o.d -o CMakeFiles/ngspice_simple_single.dir/main.cpp.o -c /home/zhouwen/simple_single/main.cpp
 
 CMakeFiles/ngspice_simple_single.dir/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/ngspice_simple_single.dir/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhouwen/ngspice_parallel/simple_single/main.cpp > CMakeFiles/ngspice_simple_single.dir/main.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhouwen/simple_single/main.cpp > CMakeFiles/ngspice_simple_single.dir/main.cpp.i
 
 CMakeFiles/ngspice_simple_single.dir/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/ngspice_simple_single.dir/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhouwen/ngspice_parallel/simple_single/main.cpp -o CMakeFiles/ngspice_simple_single.dir/main.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhouwen/simple_single/main.cpp -o CMakeFiles/ngspice_simple_single.dir/main.cpp.s
 
 CMakeFiles/ngspice_simple_single.dir/Ngspice.cpp.o: CMakeFiles/ngspice_simple_single.dir/flags.make
 CMakeFiles/ngspice_simple_single.dir/Ngspice.cpp.o: ../Ngspice.cpp
 CMakeFiles/ngspice_simple_single.dir/Ngspice.cpp.o: CMakeFiles/ngspice_simple_single.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhouwen/ngspice_parallel/simple_single/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/ngspice_simple_single.dir/Ngspice.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ngspice_simple_single.dir/Ngspice.cpp.o -MF CMakeFiles/ngspice_simple_single.dir/Ngspice.cpp.o.d -o CMakeFiles/ngspice_simple_single.dir/Ngspice.cpp.o -c /home/zhouwen/ngspice_parallel/simple_single/Ngspice.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/zhouwen/simple_single/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/ngspice_simple_single.dir/Ngspice.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ngspice_simple_single.dir/Ngspice.cpp.o -MF CMakeFiles/ngspice_simple_single.dir/Ngspice.cpp.o.d -o CMakeFiles/ngspice_simple_single.dir/Ngspice.cpp.o -c /home/zhouwen/simple_single/Ngspice.cpp
 
 CMakeFiles/ngspice_simple_single.dir/Ngspice.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/ngspice_simple_single.dir/Ngspice.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhouwen/ngspice_parallel/simple_single/Ngspice.cpp > CMakeFiles/ngspice_simple_single.dir/Ngspice.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zhouwen/simple_single/Ngspice.cpp > CMakeFiles/ngspice_simple_single.dir/Ngspice.cpp.i
 
 CMakeFiles/ngspice_simple_single.dir/Ngspice.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/ngspice_simple_single.dir/Ngspice.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhouwen/ngspice_parallel/simple_single/Ngspice.cpp -o CMakeFiles/ngspice_simple_single.dir/Ngspice.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zhouwen/simple_single/Ngspice.cpp -o CMakeFiles/ngspice_simple_single.dir/Ngspice.cpp.s
 
 # Object files for target ngspice_simple_single
 ngspice_simple_single_OBJECTS = \
@@ -110,7 +110,7 @@ ngspice_simple_single: CMakeFiles/ngspice_simple_single.dir/Ngspice.cpp.o
 ngspice_simple_single: CMakeFiles/ngspice_simple_single.dir/build.make
 ngspice_simple_single: /usr/local/lib/libngspice.so
 ngspice_simple_single: CMakeFiles/ngspice_simple_single.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/zhouwen/ngspice_parallel/simple_single/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable ngspice_simple_single"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/zhouwen/simple_single/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable ngspice_simple_single"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/ngspice_simple_single.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -122,6 +122,6 @@ CMakeFiles/ngspice_simple_single.dir/clean:
 .PHONY : CMakeFiles/ngspice_simple_single.dir/clean
 
 CMakeFiles/ngspice_simple_single.dir/depend:
-	cd /home/zhouwen/ngspice_parallel/simple_single/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/zhouwen/ngspice_parallel/simple_single /home/zhouwen/ngspice_parallel/simple_single /home/zhouwen/ngspice_parallel/simple_single/build /home/zhouwen/ngspice_parallel/simple_single/build /home/zhouwen/ngspice_parallel/simple_single/build/CMakeFiles/ngspice_simple_single.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/zhouwen/simple_single/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/zhouwen/simple_single /home/zhouwen/simple_single /home/zhouwen/simple_single/build /home/zhouwen/simple_single/build /home/zhouwen/simple_single/build/CMakeFiles/ngspice_simple_single.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/ngspice_simple_single.dir/depend
 

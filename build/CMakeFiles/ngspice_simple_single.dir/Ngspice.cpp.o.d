@@ -1,8 +1,6 @@
 CMakeFiles/ngspice_simple_single.dir/Ngspice.cpp.o: \
- /home/zhouwen/ngspice_parallel/simple_single/Ngspice.cpp \
- /usr/include/stdc-predef.h \
- /home/zhouwen/ngspice_parallel/simple_single/Ngspice.hpp \
- /usr/include/c++/11/complex \
+ /home/zhouwen/simple_single/Ngspice.cpp /usr/include/stdc-predef.h \
+ /home/zhouwen/simple_single/Ngspice.hpp /usr/include/c++/11/complex \
  /usr/include/x86_64-linux-gnu/c++/11/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/11/bits/os_defines.h \
  /usr/include/features.h /usr/include/features-time64.h \
